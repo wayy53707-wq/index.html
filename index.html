@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glow Sicha Skincare</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR: Langkah 4 -->
+<nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">✨ Glow Sicha</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Buka menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto me-3">
+        <li><a class="nav-link" href="#produk">Produk</a></li>
+        <li><a class="nav-link" href="#kabar">Testimoni dan promo</a></li>
+      </ul>
+      <button id="tombolTema" class="btn btn-outline-light btn-sm me-2"></button>
+      <button class="btn btn-mawar btn-sm" data-bs-toggle="modal" data-bs-target="#pesan">Pesan</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO: Langkah 5 -->
+<header class="hero">
+  <div class="cahaya"></div>
+  <div class="container isi pt-5">
+    <h1 class="col-lg-9">Kulit sehat, wajah bercahaya bersama Glow Sicha</h1>
+    <p class="fs-5 col-lg-6">Promo akhir tahun berakhir dalam <strong id="sisa"></strong> hari. Diskon 20% untuk semua serum.</p>
+    <button class="btn btn-mawar btn-lg me-2 mb-2" data-bs-toggle="modal" data-bs-target="#pesan">Pesan sekarang</button>
+    <a class="btn btn-outline-light btn-lg mb-2" href="#produk">Lihat produk</a>
+  </div>
+  <svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g fill="#4a1238">
+      <path d="M232 128V96a18 28 0 0 1 36 0v32zM205 150h90a14 14 0 0 1 14 14v112a14 14 0 0 1-14 14h-90a14 14 0 0 1-14-14V164a14 14 0 0 1 14-14zM236 128h28v22h-28z"/>
+      <path d="M345 145h40v25h-40zM335 170h60a10 10 0 0 1 10 10v100a10 10 0 0 1-10 10h-60a10 10 0 0 1-10-10V180a10 10 0 0 1 10-10z"/>
+      <path d="M510 150h180a10 10 0 0 1 10 10v30H500v-30a10 10 0 0 1 10-10zM500 190h200a20 20 0 0 1 20 20v70a20 20 0 0 1-20 20H500a20 20 0 0 1-20-20v-70a20 20 0 0 1 20-20z"/>
+      <path d="M795 145h50v30h-50zM785 175h70a10 10 0 0 1 10 10v95a10 10 0 0 1-10 10h-70a10 10 0 0 1-10-10v-95a10 10 0 0 1 10-10z"/>
+      <path d="M945 112h20v28h-20zM925 98h75v14h-75zM990 98h20v10h-20zM916 140h98a16 16 0 0 1 16 16v124a16 16 0 0 1-16 16h-98a16 16 0 0 1-16-16V156a16 16 0 0 1 16-16z"/>
+      <path d="M0 270Q150 230 300 265T600 260T900 265T1200 245V300H0Z"/>
+    </g>
+    <g style="fill:var(--label)">
+      <rect x="213" y="188" width="74" height="62" rx="8"/>
+      <rect x="338" y="195" width="54" height="50" rx="8"/>
+      <rect x="520" y="212" width="160" height="42" rx="8"/>
+      <rect x="788" y="198" width="54" height="52" rx="8"/>
+      <rect x="926" y="176" width="78" height="64" rx="8"/>
+    </g>
+    <g id="kilau"></g>
+  </svg>
+</header>
+
+<main>
+<!-- STATISTIK: Langkah 6 -->
+  <div class="container py-5">
+    <div class="row text-center g-4">
+      <div class="col-6 col-md-3"><div class="angka" data-n="25000" data-s="+">0</div>Pelanggan setia</div>
+      <div class="col-6 col-md-3"><div class="angka" data-n="6">0</div>Produk andalan</div>
+      <div class="col-6 col-md-3"><div class="angka" data-n="120">0</div>Reseller resmi</div>
+      <div class="col-6 col-md-3"><div class="angka" data-n="96" data-s="%">0</div>Pelanggan puas</div>
+    </div>
+  </div>
+
+<!-- PRODUK: Langkah 7 -->
+  <section id="produk" class="container py-4">
+    <h2>Pilih perawatan kulitmu</h2>
+    <div class="nav nav-pills my-3" id="filter">
+      <button class="nav-link active" data-f="semua">Semua</button>
+      <button class="nav-link" data-f="cuci">Pembersih</button>
+      <button class="nav-link" data-f="serum">Serum</button>
+      <button class="nav-link" data-f="lindung">Pelembap dan tabir surya</button>
+    </div>
+    <div class="row g-4" id="kartu"></div>
+  </section>
+
+<!-- TESTIMONI DAN PROMO: Langkah 8 -->
+  <section id="kabar" class="container py-5">
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <h2>Kata pelanggan</h2>
+        <div id="geser" class="carousel slide rounded-4 overflow-hidden text-white" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active"><div class="testi p-5 d-flex flex-column justify-content-end" style="background:linear-gradient(135deg,#4a1238,#b0306a)"><h3>"Wajah terasa lebih cerah dalam dua minggu"</h3><p>Rani, Medan. Memakai Vitamin C Brightening Serum setiap pagi.</p></div></div>
+            <div class="carousel-item"><div class="testi p-5 d-flex flex-column justify-content-end" style="background:linear-gradient(135deg,#7a2d0b,#e0703a)"><h3>"Sunscreen ringan dan tidak lengket"</h3><p>Dita, Kisaran. Nyaman dipakai seharian di bawah makeup.</p></div></div>
+            <div class="carousel-item"><div class="testi p-5 d-flex flex-column justify-content-end" style="background:linear-gradient(135deg,#3b1a6b,#8a4fd0)"><h3>"Kulit berminyak jadi lebih terkontrol"</h3><p>Sinta, Binjai. Niacinamide Serum cocok untuk kulit berjerawat.</p></div></div>
+          </div>
+          <button class="carousel-control-prev" data-bs-target="#geser" data-bs-slide="prev" aria-label="Sebelumnya"><span class="carousel-control-prev-icon"></span></button>
+          <button class="carousel-control-next" data-bs-target="#geser" data-bs-slide="next" aria-label="Berikutnya"><span class="carousel-control-next-icon"></span></button>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <h2>Promo dan info</h2>
+        <div class="accordion" id="agenda">
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#a1">Promo akhir tahun: diskon 20%</button></h3><div id="a1" class="accordion-collapse collapse show" data-bs-parent="#agenda"><div class="accordion-body">Berlaku untuk semua serum sampai 31 Desember 2026.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a2">Gratis ongkir</button></h3><div id="a2" class="accordion-collapse collapse" data-bs-parent="#agenda"><div class="accordion-body">Gratis ongkos kirim untuk pembelian minimal Rp150.000.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a3">Garansi 7 hari</button></h3><div id="a3" class="accordion-collapse collapse" data-bs-parent="#agenda"><div class="accordion-body">Produk rusak atau tidak sesuai bisa ditukar dalam 7 hari setelah diterima.</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER: Langkah 9 -->
+<footer class="kaki text-center py-4">Contoh desain. Nama merek, harga, dan testimoni bersifat fiktif.</footer>
+
+<!-- MODAL DAN TOAST: Langkah 10 -->
+<div class="modal fade" id="info" tabindex="-1" aria-labelledby="namaProduk" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h3 class="modal-title fs-5" id="namaProduk"></h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+    <div class="modal-body"><p id="manfaat"></p><p class="harga fs-4 mb-0" id="harga"></p></div>
+    <div class="modal-footer"><button class="btn btn-mawar" data-bs-toggle="modal" data-bs-target="#pesan">Pesan produk ini</button></div>
+  </div></div>
+</div>
+
+<div class="modal fade" id="pesan" tabindex="-1" aria-labelledby="judulPesan" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><form class="modal-content" id="formPesan" novalidate>
+    <div class="modal-header"><h3 class="modal-title fs-5" id="judulPesan">Form pemesanan</h3><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+    <div class="modal-body">
+      <label class="form-label" for="nama">Nama lengkap</label><input class="form-control mb-3" id="nama" required>
+      <label class="form-label" for="hp">Nomor WhatsApp</label><input class="form-control mb-3" id="hp" type="tel" pattern="[0-9]{9,14}" placeholder="08123456789" required>
+      <label class="form-label" for="pilih">Produk</label><select class="form-select" id="pilih" required></select>
+    </div>
+    <div class="modal-footer"><button class="btn btn-mawar">Kirim pesanan</button></div>
+  </form></div>
+</div>
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div class="toast" id="toast" role="status"><div class="toast-body">Formulir sudah lengkap. Ini simulasi, data belum dikirim.</div></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
